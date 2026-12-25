@@ -1,0 +1,4 @@
+fabio
+numpy
+Pillow
+scipy
